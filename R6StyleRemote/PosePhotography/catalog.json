@@ -1,0 +1,1172 @@
+[
+  {
+    "id": "standing-natural",
+    "name": "作品前侧立",
+    "instruction": "身体与展墙成小角度侧立，双手放松，给作品留出空间。",
+    "scene": "艺术中心",
+    "sceneIntent": "利用展墙、走廊、长椅和留白，让人物与作品形成关系。",
+    "suggestedCompositionID": "thirds-right",
+    "order": 0,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "standing-natural.png",
+    "revision": "d6a07ce41d3e"
+  },
+  {
+    "id": "standing-hip",
+    "name": "背影看展",
+    "instruction": "背向镜头看作品，双脚错开，肩膀自然放松。",
+    "scene": "艺术中心",
+    "sceneIntent": "利用展墙、走廊、长椅和留白，让人物与作品形成关系。",
+    "suggestedCompositionID": "environment-left",
+    "order": 1,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "standing-hip.png",
+    "revision": "e532e94ba800"
+  },
+  {
+    "id": "standing-both-hips",
+    "name": "展廊回眸",
+    "instruction": "沿展廊轻轻迈步，身体朝前，头部自然回望。",
+    "scene": "艺术中心",
+    "sceneIntent": "利用展墙、走廊、长椅和留白，让人物与作品形成关系。",
+    "suggestedCompositionID": "leading-lines",
+    "order": 2,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "standing-both-hips.png",
+    "revision": "ec6e4091a1d5"
+  },
+  {
+    "id": "sitting-natural",
+    "name": "长椅斜坐",
+    "instruction": "在展厅长椅上微侧坐，双手自然放在座面或腿边。",
+    "scene": "艺术中心",
+    "sceneIntent": "利用展墙、走廊、长椅和留白，让人物与作品形成关系。",
+    "suggestedCompositionID": "symmetry",
+    "order": 3,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "sitting-natural.png",
+    "revision": "1755b0b2aef3"
+  },
+  {
+    "id": "sitting-together",
+    "name": "坐看画册",
+    "instruction": "坐在展厅长椅上，双手轻捧画册，视线自然向下。",
+    "scene": "艺术中心",
+    "sceneIntent": "利用展墙、走廊、长椅和留白，让人物与作品形成关系。",
+    "suggestedCompositionID": "thirds-left",
+    "order": 4,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "sitting-together.png",
+    "revision": "0d2600e21d0e"
+  },
+  {
+    "id": "portrait-natural",
+    "name": "侧脸看画",
+    "instruction": "身体侧向作品，头部微微转向画面，双肩放松。",
+    "scene": "艺术中心",
+    "sceneIntent": "利用展墙、走廊、长椅和留白，让人物与作品形成关系。",
+    "suggestedCompositionID": "thirds-right",
+    "order": 5,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "portrait-natural.png",
+    "revision": "2762cf0a388d"
+  },
+  {
+    "id": "portrait-cheek",
+    "name": "窗边撩发",
+    "instruction": "面向展厅窗边，一手轻理耳边头发，视线微微向下。",
+    "scene": "艺术中心",
+    "sceneIntent": "利用展墙、走廊、长椅和留白，让人物与作品形成关系。",
+    "suggestedCompositionID": "negative-space",
+    "order": 6,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "portrait-cheek.png",
+    "revision": "1db3c3329861"
+  },
+  {
+    "id": "standing-wave",
+    "name": "吧台拿杯",
+    "instruction": "身体微侧，一手拿杯、一手扶吧台，重心放在一条腿上。",
+    "scene": "咖啡店",
+    "sceneIntent": "利用吧台、窗边和桌面，通过拿杯、托腮、翻书形成自然互动。",
+    "suggestedCompositionID": "thirds-left",
+    "order": 7,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "standing-wave.png",
+    "revision": "1364d89fd7c2"
+  },
+  {
+    "id": "standing-stretch",
+    "name": "门口扶领",
+    "instruction": "在咖啡店门口自然停步，轻扶衣领，头部微微低下。",
+    "scene": "咖啡店",
+    "sceneIntent": "利用吧台、窗边和桌面，通过拿杯、托腮、翻书形成自然互动。",
+    "suggestedCompositionID": "thirds-right",
+    "order": 8,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "standing-stretch.png",
+    "revision": "a08683e34c9a"
+  },
+  {
+    "id": "standing-hair",
+    "name": "窗边倚靠",
+    "instruction": "侧身轻靠窗边，手臂自然放置，看向窗外。",
+    "scene": "咖啡店",
+    "sceneIntent": "利用吧台、窗边和桌面，通过拿杯、托腮、翻书形成自然互动。",
+    "suggestedCompositionID": "thirds-left",
+    "order": 9,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "standing-hair.png",
+    "revision": "06e53cb000f9"
+  },
+  {
+    "id": "sitting-cross",
+    "name": "桌边托腮",
+    "instruction": "一手肘轻搭桌边托腮，身体微侧，另一只手放松。",
+    "scene": "咖啡店",
+    "sceneIntent": "利用吧台、窗边和桌面，通过拿杯、托腮、翻书形成自然互动。",
+    "suggestedCompositionID": "thirds-right",
+    "order": 10,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "sitting-cross.png",
+    "revision": "627922e26f90"
+  },
+  {
+    "id": "sitting-cheek",
+    "name": "侧坐端杯",
+    "instruction": "侧坐在小桌旁，轻叠双腿，一手端杯，看向窗边。",
+    "scene": "咖啡店",
+    "sceneIntent": "利用吧台、窗边和桌面，通过拿杯、托腮、翻书形成自然互动。",
+    "suggestedCompositionID": "thirds-left",
+    "order": 11,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "sitting-cheek.png",
+    "revision": "fd916e4d6a20"
+  },
+  {
+    "id": "portrait-hair",
+    "name": "双手捧杯",
+    "instruction": "双手轻捧咖啡杯，身体微侧，肩膀放松。",
+    "scene": "咖啡店",
+    "sceneIntent": "利用吧台、窗边和桌面，通过拿杯、托腮、翻书形成自然互动。",
+    "suggestedCompositionID": "center",
+    "order": 12,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "portrait-hair.png",
+    "revision": "d35e644159fd"
+  },
+  {
+    "id": "portrait-fold",
+    "name": "低头翻书",
+    "instruction": "双手轻捧打开的书，低头看一页，身体朝向自然光。",
+    "scene": "咖啡店",
+    "sceneIntent": "利用吧台、窗边和桌面，通过拿杯、托腮、翻书形成自然互动。",
+    "suggestedCompositionID": "golden-left",
+    "order": 13,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "portrait-fold.png",
+    "revision": "63e03d180701"
+  },
+  {
+    "id": "standing-both-hair",
+    "name": "门口回望",
+    "instruction": "在餐厅门口自然停步，身体微侧，头部轻轻回望。",
+    "scene": "餐厅",
+    "sceneIntent": "围绕入座、菜单、杯子和餐桌交流设计，保持用餐时的松弛感。",
+    "suggestedCompositionID": "frame",
+    "order": 14,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "standing-both-hair.png",
+    "revision": "479c62eeb209"
+  },
+  {
+    "id": "standing-open",
+    "name": "扶椅侧立",
+    "instruction": "一手轻扶餐椅椅背，身体微侧，另一只手自然放下。",
+    "scene": "餐厅",
+    "sceneIntent": "围绕入座、菜单、杯子和餐桌交流设计，保持用餐时的松弛感。",
+    "suggestedCompositionID": "thirds-right",
+    "order": 15,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "standing-open.png",
+    "revision": "d3f8f32e9f00"
+  },
+  {
+    "id": "standing-fold",
+    "name": "餐后提包",
+    "instruction": "从餐椅旁起身停步，一手轻提包带，身体保持自然。",
+    "scene": "餐厅",
+    "sceneIntent": "围绕入座、菜单、杯子和餐桌交流设计，保持用餐时的松弛感。",
+    "suggestedCompositionID": "diagonal",
+    "order": 16,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "standing-fold.png",
+    "revision": "a28a1d9fa304"
+  },
+  {
+    "id": "sitting-hair",
+    "name": "翻阅菜单",
+    "instruction": "侧坐在餐桌旁，双手自然拿菜单，低头看一页。",
+    "scene": "餐厅",
+    "sceneIntent": "围绕入座、菜单、杯子和餐桌交流设计，保持用餐时的松弛感。",
+    "suggestedCompositionID": "thirds-left",
+    "order": 17,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "sitting-hair.png",
+    "revision": "1e6cb34dfc95"
+  },
+  {
+    "id": "sitting-hands",
+    "name": "举杯微笑",
+    "instruction": "轻端水杯到胸前，身体微侧，像与同伴自然聊天。",
+    "scene": "餐厅",
+    "sceneIntent": "围绕入座、菜单、杯子和餐桌交流设计，保持用餐时的松弛感。",
+    "suggestedCompositionID": "thirds-right",
+    "order": 18,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "sitting-hands.png",
+    "revision": "1b2f04f49283"
+  },
+  {
+    "id": "portrait-heart",
+    "name": "餐桌托腮",
+    "instruction": "一只手肘轻搭餐桌，托住脸侧，视线看向同伴。",
+    "scene": "餐厅",
+    "sceneIntent": "围绕入座、菜单、杯子和餐桌交流设计，保持用餐时的松弛感。",
+    "suggestedCompositionID": "golden-right",
+    "order": 19,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "portrait-heart.png",
+    "revision": "ff996fa59cde"
+  },
+  {
+    "id": "portrait-wave",
+    "name": "端杯侧望",
+    "instruction": "一手轻拿水杯，身体微侧，头部看向餐厅窗边。",
+    "scene": "餐厅",
+    "sceneIntent": "围绕入座、菜单、杯子和餐桌交流设计，保持用餐时的松弛感。",
+    "suggestedCompositionID": "golden-left",
+    "order": 20,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "portrait-wave.png",
+    "revision": "c90390847b46"
+  },
+  {
+    "id": "standing-step",
+    "name": "街头迈步",
+    "instruction": "自然向前迈步，双臂随步伐摆动，视线看向前侧。",
+    "scene": "街头",
+    "sceneIntent": "利用街角、墙面、台阶和路过动作，避免正面站直摆拍。",
+    "suggestedCompositionID": "diagonal",
+    "order": 21,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "standing-step.png",
+    "revision": "12880fe5973c"
+  },
+  {
+    "id": "standing-cross",
+    "name": "倚墙交腿",
+    "instruction": "身体轻靠墙面，双脚自然交叉，手臂放松。",
+    "scene": "街头",
+    "sceneIntent": "利用街角、墙面、台阶和路过动作，避免正面站直摆拍。",
+    "suggestedCompositionID": "thirds-left",
+    "order": 22,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "standing-cross.png",
+    "revision": "5d33b5d49a58"
+  },
+  {
+    "id": "standing-point",
+    "name": "回头招手",
+    "instruction": "身体朝前走，轻轻回头，一只手自然抬起打招呼。",
+    "scene": "街头",
+    "sceneIntent": "利用街角、墙面、台阶和路过动作，避免正面站直摆拍。",
+    "suggestedCompositionID": "thirds-right",
+    "order": 23,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "standing-point.png",
+    "revision": "a34caa9f5bbd"
+  },
+  {
+    "id": "sitting-knees",
+    "name": "石阶侧坐",
+    "instruction": "身体微侧坐在宽台阶上，双手自然放在身旁。",
+    "scene": "街头",
+    "sceneIntent": "利用街角、墙面、台阶和路过动作，避免正面站直摆拍。",
+    "suggestedCompositionID": "leading-lines",
+    "order": 24,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "sitting-knees.png",
+    "revision": "a77797f9854b"
+  },
+  {
+    "id": "sitting-open",
+    "name": "路边扶膝",
+    "instruction": "在宽台阶上轻轻前倾，双手自然扶膝，肩部放松。",
+    "scene": "街头",
+    "sceneIntent": "利用街角、墙面、台阶和路过动作，避免正面站直摆拍。",
+    "suggestedCompositionID": "center",
+    "order": 25,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "sitting-open.png",
+    "revision": "56063726a5aa"
+  },
+  {
+    "id": "portrait-both-cheeks",
+    "name": "插袋回望",
+    "instruction": "一只手轻插口袋，身体微侧，头部自然回望。",
+    "scene": "街头",
+    "sceneIntent": "利用街角、墙面、台阶和路过动作，避免正面站直摆拍。",
+    "suggestedCompositionID": "golden-right",
+    "order": 26,
+    "photoRect": [
+      0.12,
+      0.02,
+      0.76,
+      0.66
+    ],
+    "path": "portrait-both-cheeks.png",
+    "revision": "b1b64e2264c4"
+  },
+  {
+    "id": "portrait-open",
+    "name": "轻理衣领",
+    "instruction": "一手轻理衣领，头部微低，另一只手自然放松。",
+    "scene": "街头",
+    "sceneIntent": "利用街角、墙面、台阶和路过动作，避免正面站直摆拍。",
+    "suggestedCompositionID": "golden-left",
+    "order": 27,
+    "photoRect": [
+      0.12,
+      0.02,
+      0.76,
+      0.66
+    ],
+    "path": "portrait-open.png",
+    "revision": "4984fa1f43ff"
+  },
+  {
+    "id": "standing-front-hands",
+    "name": "树荫撩发",
+    "instruction": "在树荫下自然停步，一手轻理耳边头发，视线微微向下。",
+    "scene": "公园",
+    "sceneIntent": "用树荫、湖畔、长椅、草坪和花朵形成轻松的户外互动。",
+    "suggestedCompositionID": "thirds-left",
+    "order": 28,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "standing-front-hands.png",
+    "revision": "b8058083039d"
+  },
+  {
+    "id": "standing-pocket",
+    "name": "湖畔扶发",
+    "instruction": "面向湖畔微风，双手轻理被风吹起的头发。",
+    "scene": "公园",
+    "sceneIntent": "用树荫、湖畔、长椅、草坪和花朵形成轻松的户外互动。",
+    "suggestedCompositionID": "environment-right",
+    "order": 29,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "standing-pocket.png",
+    "revision": "a8c82d36b7b3"
+  },
+  {
+    "id": "standing-overhead",
+    "name": "轻拂树叶",
+    "instruction": "侧身靠近低垂树枝，一只手轻轻触碰身旁树叶。",
+    "scene": "公园",
+    "sceneIntent": "用树荫、湖畔、长椅、草坪和花朵形成轻松的户外互动。",
+    "suggestedCompositionID": "frame",
+    "order": 30,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "standing-overhead.png",
+    "revision": "9de49062fdf4"
+  },
+  {
+    "id": "sitting-support",
+    "name": "长椅并膝",
+    "instruction": "侧坐在长椅上，双膝自然靠拢，双手轻放腿上。",
+    "scene": "公园",
+    "sceneIntent": "用树荫、湖畔、长椅、草坪和花朵形成轻松的户外互动。",
+    "suggestedCompositionID": "thirds-right",
+    "order": 31,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "sitting-support.png",
+    "revision": "85f844120816"
+  },
+  {
+    "id": "sitting-ankles",
+    "name": "草坪侧坐",
+    "instruction": "在草坪上微侧坐，双腿向一侧收拢，一只手自然撑地。",
+    "scene": "公园",
+    "sceneIntent": "用树荫、湖畔、长椅、草坪和花朵形成轻松的户外互动。",
+    "suggestedCompositionID": "environment-left",
+    "order": 32,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "sitting-ankles.png",
+    "revision": "da7aa185bd06"
+  },
+  {
+    "id": "portrait-chest",
+    "name": "侧脸别发",
+    "instruction": "身体微侧，一手将头发轻别到耳后，看向侧方。",
+    "scene": "公园",
+    "sceneIntent": "用树荫、湖畔、长椅、草坪和花朵形成轻松的户外互动。",
+    "suggestedCompositionID": "golden-left",
+    "order": 33,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "portrait-chest.png",
+    "revision": "09a1ab2b86f9"
+  },
+  {
+    "id": "portrait-hands",
+    "name": "双手捧花",
+    "instruction": "双手轻捧一小束花，身体微侧，视线自然落在花上。",
+    "scene": "公园",
+    "sceneIntent": "用树荫、湖畔、长椅、草坪和花朵形成轻松的户外互动。",
+    "suggestedCompositionID": "center",
+    "order": 34,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "portrait-hands.png",
+    "revision": "255e9ede47a0"
+  },
+  {
+    "id": "standing-chest",
+    "name": "倚栏抱臂",
+    "instruction": "轻靠观景栏杆，双臂松松交叠，视线看向远处。",
+    "scene": "旅行",
+    "sceneIntent": "围绕观景、停步休息、看地图和举相机设计，给环境保留空间。",
+    "suggestedCompositionID": "environment-left",
+    "order": 35,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "standing-chest.png",
+    "revision": "be816b42f597"
+  },
+  {
+    "id": "standing-relaxed-leg",
+    "name": "远眺指景",
+    "instruction": "身体朝向风景，一手自然指向远处，另一只手放松。",
+    "scene": "旅行",
+    "sceneIntent": "围绕观景、停步休息、看地图和举相机设计，给环境保留空间。",
+    "suggestedCompositionID": "environment-right",
+    "order": 36,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "standing-relaxed-leg.png",
+    "revision": "9f5b811dd096"
+  },
+  {
+    "id": "standing-shoulder",
+    "name": "扶帽远望",
+    "instruction": "身体微侧，一手轻扶帽檐，视线看向开阔风景。",
+    "scene": "旅行",
+    "sceneIntent": "围绕观景、停步休息、看地图和举相机设计，给环境保留空间。",
+    "suggestedCompositionID": "small-subject",
+    "order": 37,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "standing-shoulder.png",
+    "revision": "1b0e1d1329b1"
+  },
+  {
+    "id": "sitting-stretch",
+    "name": "石阶交握",
+    "instruction": "在景区宽台阶上轻轻前倾，双手在膝前自然交握。",
+    "scene": "旅行",
+    "sceneIntent": "围绕观景、停步休息、看地图和举相机设计，给环境保留空间。",
+    "suggestedCompositionID": "leading-lines",
+    "order": 38,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "sitting-stretch.png",
+    "revision": "626183bf84e0"
+  },
+  {
+    "id": "sitting-wave",
+    "name": "长椅伸展",
+    "instruction": "坐稳后双臂自然向两侧舒展，身体轻轻转动。",
+    "scene": "旅行",
+    "sceneIntent": "围绕观景、停步休息、看地图和举相机设计，给环境保留空间。",
+    "suggestedCompositionID": "horizon-low",
+    "order": 39,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "sitting-wave.png",
+    "revision": "db90cc3eaa25"
+  },
+  {
+    "id": "portrait-shoulder",
+    "name": "举相机看景",
+    "instruction": "双手自然举起相机，身体微侧，像在观察前方风景。",
+    "scene": "旅行",
+    "sceneIntent": "围绕观景、停步休息、看地图和举相机设计，给环境保留空间。",
+    "suggestedCompositionID": "thirds-right",
+    "order": 40,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "portrait-shoulder.png",
+    "revision": "2a0d90073d30"
+  },
+  {
+    "id": "portrait-collar",
+    "name": "地图指景",
+    "instruction": "一手拿展开的地图，另一只手轻指一处，身体微侧。",
+    "scene": "旅行",
+    "sceneIntent": "围绕观景、停步休息、看地图和举相机设计，给环境保留空间。",
+    "suggestedCompositionID": "golden-left",
+    "order": 41,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "portrait-collar.png",
+    "revision": "c134e6a967c7"
+  },
+  {
+    "id": "art-sculpture-backhands",
+    "name": "雕塑旁背手",
+    "instruction": "站在雕塑一侧，双手轻放身后，身体微侧，视线看向作品。",
+    "category": "站姿",
+    "scene": "艺术中心",
+    "sceneIntent": "利用展墙、走廊、长椅和留白，让人物与作品形成关系。",
+    "suggestedCompositionID": "environment-right",
+    "order": 42,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "art-sculpture-backhands.png",
+    "revision": "6a4204bad2a6",
+    "subjectConstraint": "adult woman only"
+  },
+  {
+    "id": "art-corner-bag",
+    "name": "转角扶包",
+    "instruction": "在展廊转角微侧站，一手扶包带，另一只手自然垂下。",
+    "category": "站姿",
+    "scene": "艺术中心",
+    "sceneIntent": "利用展墙、走廊、长椅和留白，让人物与作品形成关系。",
+    "suggestedCompositionID": "frame",
+    "order": 43,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "art-corner-bag.png",
+    "revision": "21aa2dbbb15f",
+    "subjectConstraint": "adult woman only"
+  },
+  {
+    "id": "art-stairs-light",
+    "name": "阶梯坐看光",
+    "instruction": "坐在宽阔台阶边缘，双脚错开，抬头看向天窗的光。",
+    "category": "坐姿",
+    "scene": "艺术中心",
+    "sceneIntent": "利用展墙、走廊、长椅和留白，让人物与作品形成关系。",
+    "suggestedCompositionID": "leading-lines",
+    "order": 44,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "art-stairs-light.png",
+    "revision": "4a94983c4c42",
+    "subjectConstraint": "adult woman only"
+  },
+  {
+    "id": "art-ticket-detail",
+    "name": "低头看票",
+    "instruction": "双手在腰前轻拿展票，低头看一眼，肩膀放松。",
+    "category": "半身",
+    "scene": "艺术中心",
+    "sceneIntent": "利用展墙、走廊、长椅和留白，让人物与作品形成关系。",
+    "suggestedCompositionID": "golden-left",
+    "order": 45,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "art-ticket-detail.png",
+    "revision": "4bd2fc4285ba",
+    "subjectConstraint": "adult woman only"
+  },
+  {
+    "id": "cafe-opening-door",
+    "name": "推门入店",
+    "instruction": "轻推店门，身体朝店内，回头看镜头，另一只手自然垂下。",
+    "category": "站姿",
+    "scene": "咖啡店",
+    "sceneIntent": "利用吧台、窗边和桌面，通过拿杯、托腮、翻书形成自然互动。",
+    "suggestedCompositionID": "frame",
+    "order": 46,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "cafe-opening-door.png",
+    "revision": "24fd2d0ece32",
+    "subjectConstraint": "adult woman only"
+  },
+  {
+    "id": "cafe-bookshelf",
+    "name": "书架选书",
+    "instruction": "身体微侧，一手轻抽书，另一只手自然放在腰侧。",
+    "category": "站姿",
+    "scene": "咖啡店",
+    "sceneIntent": "利用吧台、窗边和桌面，通过拿杯、托腮、翻书形成自然互动。",
+    "suggestedCompositionID": "thirds-right",
+    "order": 47,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "cafe-bookshelf.png",
+    "revision": "0c000a4fc73d",
+    "subjectConstraint": "adult woman only"
+  },
+  {
+    "id": "cafe-high-stool",
+    "name": "高脚凳侧坐",
+    "instruction": "斜坐高脚凳，一脚踩踏杆，一脚自然垂下，双手轻放腿边。",
+    "category": "坐姿",
+    "scene": "咖啡店",
+    "sceneIntent": "利用吧台、窗边和桌面，通过拿杯、托腮、翻书形成自然互动。",
+    "suggestedCompositionID": "thirds-left",
+    "order": 48,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "cafe-high-stool.png",
+    "revision": "82a730877e53",
+    "subjectConstraint": "adult woman only"
+  },
+  {
+    "id": "cafe-stirring",
+    "name": "轻搅咖啡",
+    "instruction": "一手轻扶杯碟，一手慢慢搅咖啡，视线自然向下。",
+    "category": "半身",
+    "scene": "咖啡店",
+    "sceneIntent": "利用吧台、窗边和桌面，通过拿杯、托腮、翻书形成自然互动。",
+    "suggestedCompositionID": "golden-right",
+    "order": 49,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "cafe-stirring.png",
+    "revision": "0efa6fa56594",
+    "subjectConstraint": "adult woman only"
+  },
+  {
+    "id": "restaurant-window-wait",
+    "name": "窗边等位",
+    "instruction": "在窗边轻侧站，双手松松交握，重心放在一条腿上。",
+    "category": "站姿",
+    "scene": "餐厅",
+    "sceneIntent": "围绕入座、菜单、杯子和餐桌交流设计，保持用餐时的松弛感。",
+    "suggestedCompositionID": "thirds-left",
+    "order": 50,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "restaurant-window-wait.png",
+    "revision": "78a27d3d8e87",
+    "subjectConstraint": "adult woman only"
+  },
+  {
+    "id": "restaurant-jacket",
+    "name": "侧身搭外套",
+    "instruction": "外套轻搭在一侧手臂，另一只手扶椅背，身体微侧。",
+    "category": "站姿",
+    "scene": "餐厅",
+    "sceneIntent": "围绕入座、菜单、杯子和餐桌交流设计，保持用餐时的松弛感。",
+    "suggestedCompositionID": "thirds-right",
+    "order": 51,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "restaurant-jacket.png",
+    "revision": "3cd700f7b8a5",
+    "subjectConstraint": "adult woman only"
+  },
+  {
+    "id": "restaurant-napkin",
+    "name": "餐前铺巾",
+    "instruction": "侧坐餐椅，双手轻展餐巾放到腿上，视线看向手边。",
+    "category": "坐姿",
+    "scene": "餐厅",
+    "sceneIntent": "围绕入座、菜单、杯子和餐桌交流设计，保持用餐时的松弛感。",
+    "suggestedCompositionID": "thirds-left",
+    "order": 52,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "restaurant-napkin.png",
+    "revision": "750684cd0f90",
+    "subjectConstraint": "adult woman only"
+  },
+  {
+    "id": "restaurant-dessert",
+    "name": "轻叉甜点",
+    "instruction": "一手轻拿甜点叉，另一只手放在盘旁，看向桌边。",
+    "category": "半身",
+    "scene": "餐厅",
+    "sceneIntent": "围绕入座、菜单、杯子和餐桌交流设计，保持用餐时的松弛感。",
+    "suggestedCompositionID": "golden-left",
+    "order": 53,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "restaurant-dessert.png",
+    "revision": "0ea76d591e26",
+    "subjectConstraint": "adult woman only"
+  },
+  {
+    "id": "street-window-pause",
+    "name": "橱窗停步",
+    "instruction": "在橱窗前停半步，双手放松，侧头看向橱窗。",
+    "category": "站姿",
+    "scene": "街头",
+    "sceneIntent": "利用街角、墙面、台阶和路过动作，避免正面站直摆拍。",
+    "suggestedCompositionID": "environment-left",
+    "order": 54,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "street-window-pause.png",
+    "revision": "df905e57fe11",
+    "subjectConstraint": "adult woman only"
+  },
+  {
+    "id": "street-umbrella",
+    "name": "撑伞回望",
+    "instruction": "一手撑伞靠近肩侧，身体朝前，回头看镜头。",
+    "category": "站姿",
+    "scene": "街头",
+    "sceneIntent": "利用街角、墙面、台阶和路过动作，避免正面站直摆拍。",
+    "suggestedCompositionID": "thirds-right",
+    "order": 55,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "street-umbrella.png",
+    "revision": "cf741ceaf98f",
+    "subjectConstraint": "adult woman only"
+  },
+  {
+    "id": "street-shoelace",
+    "name": "台阶系鞋",
+    "instruction": "坐稳后身体微微前倾，双手轻理鞋带，头部自然向下。",
+    "category": "坐姿",
+    "scene": "街头",
+    "sceneIntent": "利用街角、墙面、台阶和路过动作，避免正面站直摆拍。",
+    "suggestedCompositionID": "diagonal",
+    "order": 56,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "street-shoelace.png",
+    "revision": "1aa2954864e0",
+    "subjectConstraint": "adult woman only"
+  },
+  {
+    "id": "street-sunglasses",
+    "name": "侧身戴墨镜",
+    "instruction": "身体微侧，一手扶墨镜镜腿，另一只手自然放低。",
+    "category": "半身",
+    "scene": "街头",
+    "sceneIntent": "利用街角、墙面、台阶和路过动作，避免正面站直摆拍。",
+    "suggestedCompositionID": "golden-right",
+    "order": 57,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "street-sunglasses.png",
+    "revision": "71dbbc902f0a",
+    "subjectConstraint": "adult woman only"
+  },
+  {
+    "id": "park-path-walk",
+    "name": "步道慢走",
+    "instruction": "沿步道慢慢向前走，双臂自然摆动，眼睛看向前方。",
+    "category": "站姿",
+    "scene": "公园",
+    "sceneIntent": "用树荫、湖畔、长椅、草坪和花朵形成轻松的户外互动。",
+    "suggestedCompositionID": "leading-lines",
+    "order": 58,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "park-path-walk.png",
+    "revision": "3763a6fbfcdc",
+    "subjectConstraint": "adult woman only"
+  },
+  {
+    "id": "park-flower-smell",
+    "name": "侧身闻花",
+    "instruction": "身体微侧，把一朵小花轻靠近鼻尖，另一只手放松。",
+    "category": "站姿",
+    "scene": "公园",
+    "sceneIntent": "用树荫、湖畔、长椅、草坪和花朵形成轻松的户外互动。",
+    "suggestedCompositionID": "thirds-left",
+    "order": 59,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "park-flower-smell.png",
+    "revision": "a47d88463fd4",
+    "subjectConstraint": "adult woman only"
+  },
+  {
+    "id": "park-bench-letter",
+    "name": "长椅读信",
+    "instruction": "在长椅上自然侧坐，双手轻捧信纸，低头阅读。",
+    "category": "坐姿",
+    "scene": "公园",
+    "sceneIntent": "用树荫、湖畔、长椅、草坪和花朵形成轻松的户外互动。",
+    "suggestedCompositionID": "environment-right",
+    "order": 60,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "park-bench-letter.png",
+    "revision": "6bf75ed8619c",
+    "subjectConstraint": "adult woman only"
+  },
+  {
+    "id": "park-shade-face",
+    "name": "树影遮阳",
+    "instruction": "一手抬到额前轻遮阳光，另一只手放低，侧头看向光线。",
+    "category": "半身",
+    "scene": "公园",
+    "sceneIntent": "用树荫、湖畔、长椅、草坪和花朵形成轻松的户外互动。",
+    "suggestedCompositionID": "golden-left",
+    "order": 61,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "park-shade-face.png",
+    "revision": "0a7dbaac557d",
+    "subjectConstraint": "adult woman only"
+  },
+  {
+    "id": "travel-station-suitcase",
+    "name": "车站拉箱",
+    "instruction": "轻拉行李箱停半步，身体朝前，头部自然看向侧方。",
+    "category": "站姿",
+    "scene": "旅行",
+    "sceneIntent": "围绕观景、停步休息、看地图和举相机设计，给环境保留空间。",
+    "suggestedCompositionID": "leading-lines",
+    "order": 62,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "travel-station-suitcase.png",
+    "revision": "fc3bffd60d87",
+    "subjectConstraint": "adult woman only"
+  },
+  {
+    "id": "travel-beach-shoes",
+    "name": "海边提鞋",
+    "instruction": "站在平缓沙滩上，一手轻提鞋，另一只手放松，看向海面。",
+    "category": "站姿",
+    "scene": "旅行",
+    "sceneIntent": "围绕观景、停步休息、看地图和举相机设计，给环境保留空间。",
+    "suggestedCompositionID": "environment-left",
+    "order": 63,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "travel-beach-shoes.png",
+    "revision": "c55573c1e429",
+    "subjectConstraint": "adult woman only"
+  },
+  {
+    "id": "travel-porch-map",
+    "name": "廊下翻地图",
+    "instruction": "在廊下长椅微侧坐，双手展开地图放在腿上，低头查看。",
+    "category": "坐姿",
+    "scene": "旅行",
+    "sceneIntent": "围绕观景、停步休息、看地图和举相机设计，给环境保留空间。",
+    "suggestedCompositionID": "frame",
+    "order": 64,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "travel-porch-map.png",
+    "revision": "41016e67d1c4",
+    "subjectConstraint": "adult woman only"
+  },
+  {
+    "id": "travel-binoculars",
+    "name": "举镜观景",
+    "instruction": "双手轻举望远镜，手肘自然放低，面向开阔风景。",
+    "category": "半身",
+    "scene": "旅行",
+    "sceneIntent": "围绕观景、停步休息、看地图和举相机设计，给环境保留空间。",
+    "suggestedCompositionID": "thirds-right",
+    "order": 65,
+    "photoRect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "path": "travel-binoculars.png",
+    "revision": "23367ff5243f",
+    "subjectConstraint": "adult woman only"
+  }
+]

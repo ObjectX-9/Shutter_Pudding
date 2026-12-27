@@ -1,0 +1,412 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+        A10000000000000000000093 /* CanonWiFiPTP.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000093 /* CanonWiFiPTP.swift */; };
+        A10000000000000000000094 /* CanonWiFiDiscovery.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000094 /* CanonWiFiDiscovery.swift */; };
+        A10000000000000000000090 /* CanonUSBPTP.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000090 /* CanonUSBPTP.swift */; };
+        A10000000000000000000091 /* CanonUSBStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000091 /* CanonUSBStore.swift */; };
+        A10000000000000000000092 /* CanonUSBMonitorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000092 /* CanonUSBMonitorView.swift */; };
+        A1000000000000000000008E /* PoseArtwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000008E /* PoseArtwork.swift */; };
+        A1000000000000000000008F /* PosePhotography in Resources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000008F /* PosePhotography */; };
+        A1000000000000000000008D /* CompositionGuide.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000008D /* CompositionGuide.swift */; };
+        A1000000000000000000008C /* PoseGuide.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000008C /* PoseGuide.swift */; };
+        A1000000000000000000008B /* RicohFujiLUTs in Resources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000008B /* RicohFujiLUTs */; };
+        A10000000000000000000089 /* Inject in Frameworks */ = {isa = PBXBuildFile; productRef = A90000000000000000000021 /* Inject */; };
+        A1000000000000000000008A /* InjectionNext in Frameworks */ = {isa = PBXBuildFile; productRef = A90000000000000000000022 /* InjectionNext */; };
+        A10000000000000000000088 /* FilmLUTs in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000088 /* FilmLUTs */; };
+        A10000000000000000000087 /* SlayLUTs in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000087 /* SlayLUTs */; };
+        A10000000000000000000011 /* CameraTransferStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000011 /* CameraTransferStore.swift */; };
+        A10000000000000000000012 /* CameraTransferView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000012 /* CameraTransferView.swift */; };
+		A10000000000000000000001 /* R6StyleRemoteApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000001 /* R6StyleRemoteApp.swift */; };
+		A10000000000000000000002 /* Recipe.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000002 /* Recipe.swift */; };
+		A10000000000000000000003 /* CameraClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000003 /* CameraClient.swift */; };
+		A10000000000000000000004 /* CameraStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000004 /* CameraStore.swift */; };
+		A10000000000000000000005 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000005 /* ContentView.swift */; };
+		A10000000000000000000006 /* ConnectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000006 /* ConnectionView.swift */; };
+		A10000000000000000000009 /* CanonCameraRoot.cer in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000009 /* CanonCameraRoot.cer */; };
+		A1000000000000000000000A /* CanonPairedCamera.cer in Resources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000A /* CanonPairedCamera.cer */; };
+		A1000000000000000000000B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000B /* Assets.xcassets */; };
+		A1000000000000000000000C /* CameraPhoto.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000C /* CameraPhoto.swift */; };
+		A1000000000000000000000D /* CameraAlbumStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000D /* CameraAlbumStore.swift */; };
+		A1000000000000000000000E /* CameraAlbumView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000E /* CameraAlbumView.swift */; };
+		A1000000000000000000000F /* CameraPhotoDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000F /* CameraPhotoDetailView.swift */; };
+		A10000000000000000000010 /* CameraLiveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000010 /* CameraLiveView.swift */; };
+		A10000000000000000000070 /* CameraLUT.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000070 /* CameraLUT.swift */; };
+		A10000000000000000000060 /* PhotographyContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000060 /* PhotographyContent.swift */; };
+		A10000000000000000000061 /* RecipeCommunityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000061 /* RecipeCommunityView.swift */; };
+		A10000000000000000000062 /* PhotographyLearningView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000062 /* PhotographyLearningView.swift */; };
+		A10000000000000000000071 /* PhotoDarkroom.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000071 /* PhotoDarkroom.swift */; };
+		A10000000000000000000072 /* RecipeLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000072 /* RecipeLibrary.swift */; };
+		A10000000000000000000073 /* CameraCapture.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000073 /* CameraCapture.swift */; };
+		A10000000000000000000074 /* MonitorAssist.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000074 /* MonitorAssist.swift */; };
+		A10000000000000000000075 /* CommunityService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000075 /* CommunityService.swift */; };
+		A10000000000000000000076 /* CommunityFeedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000076 /* CommunityFeedView.swift */; };
+		A10000000000000000000077 /* CameraVideoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000077 /* CameraVideoView.swift */; };
+		A10000000000000000000078 /* ProductSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000078 /* ProductSettings.swift */; };
+		A10000000000000000000079 /* MultiCameraMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000079 /* MultiCameraMonitor.swift */; };
+		A10000000000000000000080 /* UserDataSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000080 /* UserDataSync.swift */; };
+		A10000000000000000000081 /* USBPhotoImport.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000081 /* USBPhotoImport.swift */; };
+		A10000000000000000000082 /* RecipeCompatibility.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000082 /* RecipeCompatibility.swift */; };
+		A10000000000000000000083 /* CommunityLearning.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000083 /* CommunityLearning.swift */; };
+		A10000000000000000000084 /* ExternalCameraMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000084 /* ExternalCameraMonitor.swift */; };
+		A10000000000000000000085 /* XCCamera.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000085 /* XCCamera.swift */; };
+        A10000000000000000000086 /* LUTPreviewSample.png in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000086 /* LUTPreviewSample.png */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+        A20000000000000000000093 /* CanonWiFiPTP.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CanonWiFiPTP.swift; sourceTree = "<group>"; };
+        A20000000000000000000094 /* CanonWiFiDiscovery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CanonWiFiDiscovery.swift; sourceTree = "<group>"; };
+        A20000000000000000000090 /* CanonUSBPTP.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CanonUSBPTP.swift; sourceTree = "<group>"; };
+        A20000000000000000000091 /* CanonUSBStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CanonUSBStore.swift; sourceTree = "<group>"; };
+        A20000000000000000000092 /* CanonUSBMonitorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CanonUSBMonitorView.swift; sourceTree = "<group>"; };
+        A2000000000000000000008E /* PoseArtwork.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PoseArtwork.swift; sourceTree = "<group>"; };
+        A2000000000000000000008F /* PosePhotography */ = {isa = PBXFileReference; lastKnownFileType = folder; path = PosePhotography; sourceTree = "<group>"; };
+        A2000000000000000000008D /* CompositionGuide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompositionGuide.swift; sourceTree = "<group>"; };
+        A2000000000000000000008C /* PoseGuide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PoseGuide.swift; sourceTree = "<group>"; };
+        A2000000000000000000008B /* RicohFujiLUTs */ = {isa = PBXFileReference; lastKnownFileType = folder; path = RicohFujiLUTs; sourceTree = "<group>"; };
+        A20000000000000000000088 /* FilmLUTs */ = {isa = PBXFileReference; lastKnownFileType = folder; path = FilmLUTs; sourceTree = "<group>"; };
+        A20000000000000000000087 /* SlayLUTs */ = {isa = PBXFileReference; lastKnownFileType = folder; path = SlayLUTs; sourceTree = "<group>"; };
+        A20000000000000000000011 /* CameraTransferStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraTransferStore.swift; sourceTree = "<group>"; };
+        A20000000000000000000012 /* CameraTransferView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraTransferView.swift; sourceTree = "<group>"; };
+		A20000000000000000000001 /* R6StyleRemoteApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = R6StyleRemoteApp.swift; sourceTree = "<group>"; };
+		A20000000000000000000002 /* Recipe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Recipe.swift; sourceTree = "<group>"; };
+		A20000000000000000000003 /* CameraClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraClient.swift; sourceTree = "<group>"; };
+		A20000000000000000000004 /* CameraStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraStore.swift; sourceTree = "<group>"; };
+		A20000000000000000000005 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A20000000000000000000006 /* ConnectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionView.swift; sourceTree = "<group>"; };
+		A20000000000000000000007 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A20000000000000000000008 /* R6StyleRemote.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = R6StyleRemote.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A20000000000000000000009 /* CanonCameraRoot.cer */ = {isa = PBXFileReference; lastKnownFileType = file; path = CanonCameraRoot.cer; sourceTree = "<group>"; };
+		A2000000000000000000000A /* CanonPairedCamera.cer */ = {isa = PBXFileReference; lastKnownFileType = file; path = CanonPairedCamera.cer; sourceTree = "<group>"; };
+		A2000000000000000000000B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A2000000000000000000000C /* CameraPhoto.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPhoto.swift; sourceTree = "<group>"; };
+		A2000000000000000000000D /* CameraAlbumStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraAlbumStore.swift; sourceTree = "<group>"; };
+		A2000000000000000000000E /* CameraAlbumView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraAlbumView.swift; sourceTree = "<group>"; };
+		A2000000000000000000000F /* CameraPhotoDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPhotoDetailView.swift; sourceTree = "<group>"; };
+		A20000000000000000000010 /* CameraLiveView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraLiveView.swift; sourceTree = "<group>"; };
+		A20000000000000000000070 /* CameraLUT.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraLUT.swift; sourceTree = "<group>"; };
+		A20000000000000000000060 /* PhotographyContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotographyContent.swift; sourceTree = "<group>"; };
+		A20000000000000000000061 /* RecipeCommunityView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeCommunityView.swift; sourceTree = "<group>"; };
+		A20000000000000000000062 /* PhotographyLearningView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotographyLearningView.swift; sourceTree = "<group>"; };
+		A20000000000000000000071 /* PhotoDarkroom.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoDarkroom.swift; sourceTree = "<group>"; };
+		A20000000000000000000072 /* RecipeLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeLibrary.swift; sourceTree = "<group>"; };
+		A20000000000000000000073 /* CameraCapture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraCapture.swift; sourceTree = "<group>"; };
+		A20000000000000000000074 /* MonitorAssist.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonitorAssist.swift; sourceTree = "<group>"; };
+		A20000000000000000000075 /* CommunityService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommunityService.swift; sourceTree = "<group>"; };
+		A20000000000000000000076 /* CommunityFeedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommunityFeedView.swift; sourceTree = "<group>"; };
+		A20000000000000000000077 /* CameraVideoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraVideoView.swift; sourceTree = "<group>"; };
+		A20000000000000000000078 /* ProductSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductSettings.swift; sourceTree = "<group>"; };
+		A20000000000000000000079 /* MultiCameraMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MultiCameraMonitor.swift; sourceTree = "<group>"; };
+		A20000000000000000000080 /* UserDataSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDataSync.swift; sourceTree = "<group>"; };
+		A20000000000000000000081 /* USBPhotoImport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USBPhotoImport.swift; sourceTree = "<group>"; };
+		A20000000000000000000082 /* RecipeCompatibility.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeCompatibility.swift; sourceTree = "<group>"; };
+		A20000000000000000000083 /* CommunityLearning.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommunityLearning.swift; sourceTree = "<group>"; };
+		A20000000000000000000084 /* ExternalCameraMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExternalCameraMonitor.swift; sourceTree = "<group>"; };
+		A20000000000000000000085 /* XCCamera.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XCCamera.swift; sourceTree = "<group>"; };
+        A20000000000000000000086 /* LUTPreviewSample.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = LUTPreviewSample.png; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A30000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (A10000000000000000000089 /* Inject in Frameworks */, A1000000000000000000008A /* InjectionNext in Frameworks */);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A40000000000000000000001 = {
+			isa = PBXGroup;
+			children = (A40000000000000000000002 /* R6StyleRemote */, A40000000000000000000003 /* Products */);
+			sourceTree = "<group>";
+		};
+		A40000000000000000000002 /* R6StyleRemote */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000001 /* R6StyleRemoteApp.swift */,
+				A20000000000000000000005 /* ContentView.swift */,
+				A20000000000000000000062 /* PhotographyLearningView.swift */,
+				A20000000000000000000061 /* RecipeCommunityView.swift */,
+				A20000000000000000000060 /* PhotographyContent.swift */,
+				A20000000000000000000010 /* CameraLiveView.swift */,
+                A2000000000000000000008C /* PoseGuide.swift */,
+                A2000000000000000000008D /* CompositionGuide.swift */,
+                A2000000000000000000008E /* PoseArtwork.swift */,
+                A2000000000000000000008F /* PosePhotography */,
+				A20000000000000000000070 /* CameraLUT.swift */,
+                A20000000000000000000084 /* ExternalCameraMonitor.swift */,
+                A20000000000000000000085 /* XCCamera.swift */,
+                A20000000000000000000083 /* CommunityLearning.swift */,
+                A20000000000000000000082 /* RecipeCompatibility.swift */,
+                A20000000000000000000081 /* USBPhotoImport.swift */,
+                A20000000000000000000080 /* UserDataSync.swift */,
+                A20000000000000000000079 /* MultiCameraMonitor.swift */,
+                A20000000000000000000078 /* ProductSettings.swift */,
+                A20000000000000000000077 /* CameraVideoView.swift */,
+                A20000000000000000000076 /* CommunityFeedView.swift */,
+                A20000000000000000000075 /* CommunityService.swift */,
+                A20000000000000000000074 /* MonitorAssist.swift */,
+                A20000000000000000000073 /* CameraCapture.swift */,
+                A20000000000000000000072 /* RecipeLibrary.swift */,
+                A20000000000000000000071 /* PhotoDarkroom.swift */,
+				A20000000000000000000006 /* ConnectionView.swift */,
+                A20000000000000000000090 /* CanonUSBPTP.swift */,
+                A20000000000000000000091 /* CanonUSBStore.swift */,
+                A20000000000000000000092 /* CanonUSBMonitorView.swift */,
+                A20000000000000000000093 /* CanonWiFiPTP.swift */,
+                A20000000000000000000094 /* CanonWiFiDiscovery.swift */,
+				A2000000000000000000000F /* CameraPhotoDetailView.swift */,
+				A2000000000000000000000E /* CameraAlbumView.swift */,
+				A2000000000000000000000D /* CameraAlbumStore.swift */,
+                A20000000000000000000011 /* CameraTransferStore.swift */,
+                A20000000000000000000012 /* CameraTransferView.swift */,
+				A2000000000000000000000C /* CameraPhoto.swift */,
+				A20000000000000000000004 /* CameraStore.swift */,
+				A20000000000000000000003 /* CameraClient.swift */,
+				A20000000000000000000002 /* Recipe.swift */,
+				A20000000000000000000007 /* Info.plist */,
+				A20000000000000000000009 /* CanonCameraRoot.cer */,
+				A2000000000000000000000A /* CanonPairedCamera.cer */,
+                A20000000000000000000086 /* LUTPreviewSample.png */,
+                A20000000000000000000087 /* SlayLUTs */,
+                A20000000000000000000088 /* FilmLUTs */,
+                A2000000000000000000008B /* RicohFujiLUTs */,
+				A2000000000000000000000B /* Assets.xcassets */,
+			);
+			path = R6StyleRemote;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (A20000000000000000000008 /* R6StyleRemote.app */);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A50000000000000000000001 /* R6StyleRemote */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A80000000000000000000002 /* Build configuration list for PBXNativeTarget R6StyleRemote */;
+			buildPhases = (A30000000000000000000002 /* Sources */, A30000000000000000000001 /* Frameworks */, A30000000000000000000003 /* Resources */);
+			buildRules = ();
+			dependencies = ();
+			name = R6StyleRemote;
+			packageProductDependencies = (A90000000000000000000021 /* Inject */, A90000000000000000000022 /* InjectionNext */);
+			productName = R6StyleRemote;
+			productReference = A20000000000000000000008 /* R6StyleRemote.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A60000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {A50000000000000000000001 = {CreatedOnToolsVersion = 16.0; }; };
+			};
+			buildConfigurationList = A80000000000000000000001 /* Build configuration list for PBXProject R6StyleRemote */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = zh_CN;
+			hasScannedForEncodings = 0;
+			knownRegions = (zh_CN, en, Base);
+			mainGroup = A40000000000000000000001;
+			packageReferences = (A90000000000000000000011 /* Inject */, A90000000000000000000012 /* InjectionNext */);
+			productRefGroup = A40000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (A50000000000000000000001 /* R6StyleRemote */);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A30000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (A10000000000000000000009 /* CanonCameraRoot.cer in Resources */, A1000000000000000000000A /* CanonPairedCamera.cer in Resources */, A1000000000000000000000B /* Assets.xcassets in Resources */, A10000000000000000000086 /* LUTPreviewSample.png in Resources */, A10000000000000000000087 /* SlayLUTs in Resources */, A10000000000000000000088 /* FilmLUTs in Resources */, A1000000000000000000008B /* RicohFujiLUTs in Resources */, A1000000000000000000008F /* PosePhotography in Resources */);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A30000000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000001 /* R6StyleRemoteApp.swift in Sources */,
+                A10000000000000000000090 /* CanonUSBPTP.swift in Sources */,
+                A10000000000000000000091 /* CanonUSBStore.swift in Sources */,
+                A10000000000000000000092 /* CanonUSBMonitorView.swift in Sources */,
+                A10000000000000000000093 /* CanonWiFiPTP.swift in Sources */,
+                A10000000000000000000094 /* CanonWiFiDiscovery.swift in Sources */,
+				A10000000000000000000002 /* Recipe.swift in Sources */,
+				A10000000000000000000003 /* CameraClient.swift in Sources */,
+				A10000000000000000000004 /* CameraStore.swift in Sources */,
+				A10000000000000000000005 /* ContentView.swift in Sources */,
+				A10000000000000000000062 /* PhotographyLearningView.swift in Sources */,
+				A10000000000000000000061 /* RecipeCommunityView.swift in Sources */,
+				A10000000000000000000060 /* PhotographyContent.swift in Sources */,
+				A10000000000000000000010 /* CameraLiveView.swift in Sources */,
+                A1000000000000000000008C /* PoseGuide.swift in Sources */,
+                A1000000000000000000008D /* CompositionGuide.swift in Sources */,
+                A1000000000000000000008E /* PoseArtwork.swift in Sources */,
+				A10000000000000000000070 /* CameraLUT.swift in Sources */,
+                A10000000000000000000084 /* ExternalCameraMonitor.swift in Sources */,
+                A10000000000000000000085 /* XCCamera.swift in Sources */,
+                A10000000000000000000083 /* CommunityLearning.swift in Sources */,
+                A10000000000000000000082 /* RecipeCompatibility.swift in Sources */,
+                A10000000000000000000081 /* USBPhotoImport.swift in Sources */,
+                A10000000000000000000080 /* UserDataSync.swift in Sources */,
+                A10000000000000000000079 /* MultiCameraMonitor.swift in Sources */,
+                A10000000000000000000078 /* ProductSettings.swift in Sources */,
+                A10000000000000000000077 /* CameraVideoView.swift in Sources */,
+                A10000000000000000000076 /* CommunityFeedView.swift in Sources */,
+                A10000000000000000000075 /* CommunityService.swift in Sources */,
+                A10000000000000000000074 /* MonitorAssist.swift in Sources */,
+                A10000000000000000000073 /* CameraCapture.swift in Sources */,
+                A10000000000000000000072 /* RecipeLibrary.swift in Sources */,
+                A10000000000000000000071 /* PhotoDarkroom.swift in Sources */,
+				A10000000000000000000006 /* ConnectionView.swift in Sources */,
+				A1000000000000000000000F /* CameraPhotoDetailView.swift in Sources */,
+				A1000000000000000000000E /* CameraAlbumView.swift in Sources */,
+				A1000000000000000000000D /* CameraAlbumStore.swift in Sources */,
+                A10000000000000000000011 /* CameraTransferStore.swift in Sources */,
+                A10000000000000000000012 /* CameraTransferView.swift in Sources */,
+				A1000000000000000000000C /* CameraPhoto.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A70000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				COMPILATION_CACHE_ENABLE_CACHING = NO;
+				EMIT_FRONTEND_COMMAND_LINES = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_PREPROCESSOR_DEFINITIONS = ("DEBUG=1", "$(inherited)");
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A70000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		A70000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_DEBUG_DYLIB = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = R6StyleRemote/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				MARKETING_VERSION = 0.1.0;
+				OTHER_LDFLAGS = ("$(inherited)", "-Xlinker", "-interposable", "-Xlinker", "-ld_classic");
+				PRODUCT_BUNDLE_IDENTIFIER = com.zhuling.R6StyleRemote;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A70000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = R6StyleRemote/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zhuling.R6StyleRemote;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+        A90000000000000000000011 /* Inject */ = {
+            isa = XCRemoteSwiftPackageReference;
+            repositoryURL = "https://github.com/krzysztofzablocki/Inject.git";
+            requirement = {kind = exactVersion; version = 1.6.0; };
+        };
+        A90000000000000000000012 /* InjectionNext */ = {
+            isa = XCRemoteSwiftPackageReference;
+            repositoryURL = "https://github.com/johnno1962/InjectionNext.git";
+            requirement = {kind = exactVersion; version = 2.0.1; };
+        };
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+        A90000000000000000000021 /* Inject */ = {
+            isa = XCSwiftPackageProductDependency;
+            package = A90000000000000000000011 /* Inject */;
+            productName = Inject;
+        };
+        A90000000000000000000022 /* InjectionNext */ = {
+            isa = XCSwiftPackageProductDependency;
+            package = A90000000000000000000012 /* InjectionNext */;
+            productName = InjectionNext;
+        };
+/* End XCSwiftPackageProductDependency section */
+
+/* Begin XCConfigurationList section */
+		A80000000000000000000001 /* Build configuration list for PBXProject R6StyleRemote */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (A70000000000000000000001 /* Debug */, A70000000000000000000002 /* Release */);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A80000000000000000000002 /* Build configuration list for PBXNativeTarget R6StyleRemote */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (A70000000000000000000003 /* Debug */, A70000000000000000000004 /* Release */);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A60000000000000000000001 /* Project object */;
+}

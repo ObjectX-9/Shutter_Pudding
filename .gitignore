@@ -1,0 +1,12 @@
+.DS_Store
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.ipa
+*.xcarchive
+/build-device.log
+/LUT-Imports/
+/output/
+/R6StyleRemote/PosePhotography/scene-plan.json
+/R6StyleRemote/PosePhotography/generation-prompts.json

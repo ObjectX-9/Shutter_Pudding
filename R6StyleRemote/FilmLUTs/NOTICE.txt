@@ -1,0 +1,17 @@
+RawTherapee Film Simulation Collection (2015-09-20)
+Original authors: Pat David, Pavlov Dmitry, Michael Ezra et al.
+License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+https://creativecommons.org/licenses/by-sa/4.0/
+Original project: https://rawpedia.rawtherapee.com/Film_Simulation
+Distribution source: https://huggingface.co/Norton0924/OpenSourceLuts/tree/484c3c1
+
+RawTherapee Film Simulation Collection by Pat David, Pavlov Dmitry, Michael Ezra et al. · Licensed CC BY-SA 4.0 · Resampled by NicePhoto
+
+修改记录：
+NicePhoto：将原始 144³、sRGB、8 位 Hald CLUT 三线性重采样为 33³、16 位 LUT，未改色。
+R6StyleRemote：将上述 LUT1 / RGB uint16 LE 容器转换为 UTF-8 纯 3D .cube；按原顺序将通道数值除以 65535，保留 9 位小数；添加标题和署名注释，未另行调色。修改后的 LUT 继续使用 CC BY-SA 4.0。
+每款原始路径、名称及下载文件 SHA-256 见 source-manifest.json；上游修改记录见 Upstream-CHANGELOG.txt。
+
+输入 / 输出：sRGB。
+RT 表示来自 RawTherapee 胶片模拟集合；胶片名称仅用于说明模拟目标，不代表与商标所有者有关联或获得其背书。
+这些 LUT 模拟色彩外观，不包含胶片颗粒、光晕等空间效果。

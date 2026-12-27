@@ -1,0 +1,469 @@
+[
+  {
+    "id": "builtin.ricohfuji.vanvchen-lab.van-positive",
+    "name": "理光风格·正片",
+    "category": "反转片",
+    "path": "01-MIT-CCBYSA/Ricoh-Van/van-positive.cube",
+    "source": "vanvchen-lab/van-cinematic-gr-photo · MIT",
+    "input": "sRGB → sRGB；仅全局色彩，不含颗粒、光晕、HDF 或局部 HDR 效果",
+    "license": "MIT",
+    "noticeFiles": [
+      "Sources/vanvchen-lab/README.md",
+      "Sources/vanvchen-lab/LICENSE"
+    ]
+  },
+  {
+    "id": "builtin.ricohfuji.vanvchen-lab.van-negative",
+    "name": "理光风格·负片",
+    "category": "彩色负片",
+    "path": "01-MIT-CCBYSA/Ricoh-Van/van-negative.cube",
+    "source": "vanvchen-lab/van-cinematic-gr-photo · MIT",
+    "input": "sRGB → sRGB；仅全局色彩，不含颗粒、光晕、HDF 或局部 HDR 效果",
+    "license": "MIT",
+    "noticeFiles": [
+      "Sources/vanvchen-lab/README.md",
+      "Sources/vanvchen-lab/LICENSE"
+    ]
+  },
+  {
+    "id": "builtin.ricohfuji.vanvchen-lab.van-bleach",
+    "name": "理光风格·漂白旁路",
+    "category": "创意风格",
+    "path": "01-MIT-CCBYSA/Ricoh-Van/van-bleach.cube",
+    "source": "vanvchen-lab/van-cinematic-gr-photo · MIT",
+    "input": "sRGB → sRGB；仅全局色彩，不含颗粒、光晕、HDF 或局部 HDR 效果",
+    "license": "MIT",
+    "noticeFiles": [
+      "Sources/vanvchen-lab/README.md",
+      "Sources/vanvchen-lab/LICENSE"
+    ]
+  },
+  {
+    "id": "builtin.ricohfuji.vanvchen-lab.van-standard",
+    "name": "理光风格·标准",
+    "category": "基础调色",
+    "path": "01-MIT-CCBYSA/Ricoh-Van/van-standard.cube",
+    "source": "vanvchen-lab/van-cinematic-gr-photo · MIT",
+    "input": "sRGB → sRGB；仅全局色彩，不含颗粒、光晕、HDF 或局部 HDR 效果",
+    "license": "MIT",
+    "noticeFiles": [
+      "Sources/vanvchen-lab/README.md",
+      "Sources/vanvchen-lab/LICENSE"
+    ]
+  },
+  {
+    "id": "builtin.ricohfuji.vanvchen-lab.van-vivid",
+    "name": "理光风格·鲜艳",
+    "category": "基础调色",
+    "path": "01-MIT-CCBYSA/Ricoh-Van/van-vivid.cube",
+    "source": "vanvchen-lab/van-cinematic-gr-photo · MIT",
+    "input": "sRGB → sRGB；仅全局色彩，不含颗粒、光晕、HDF 或局部 HDR 效果",
+    "license": "MIT",
+    "noticeFiles": [
+      "Sources/vanvchen-lab/README.md",
+      "Sources/vanvchen-lab/LICENSE"
+    ]
+  },
+  {
+    "id": "builtin.ricohfuji.vanvchen-lab.van-softmono",
+    "name": "理光风格·柔和黑白",
+    "category": "黑白",
+    "path": "01-MIT-CCBYSA/Ricoh-Van/van-softmono.cube",
+    "source": "vanvchen-lab/van-cinematic-gr-photo · MIT",
+    "input": "sRGB → sRGB；仅全局色彩，不含颗粒、光晕、HDF 或局部 HDR 效果",
+    "license": "MIT",
+    "noticeFiles": [
+      "Sources/vanvchen-lab/README.md",
+      "Sources/vanvchen-lab/LICENSE"
+    ]
+  },
+  {
+    "id": "builtin.ricohfuji.vanvchen-lab.van-hicontrast",
+    "name": "理光风格·高对比黑白",
+    "category": "黑白",
+    "path": "01-MIT-CCBYSA/Ricoh-Van/van-hicontrast.cube",
+    "source": "vanvchen-lab/van-cinematic-gr-photo · MIT",
+    "input": "sRGB → sRGB；仅全局色彩，不含颗粒、光晕、HDF 或局部 HDR 效果",
+    "license": "MIT",
+    "noticeFiles": [
+      "Sources/vanvchen-lab/README.md",
+      "Sources/vanvchen-lab/LICENSE"
+    ]
+  },
+  {
+    "id": "builtin.ricohfuji.vanvchen-lab.van-hdrtone",
+    "name": "理光风格·HDR影调",
+    "category": "创意风格",
+    "path": "01-MIT-CCBYSA/Ricoh-Van/van-hdrtone.cube",
+    "source": "vanvchen-lab/van-cinematic-gr-photo · MIT",
+    "input": "sRGB → sRGB；仅全局色彩，不含颗粒、光晕、HDF 或局部 HDR 效果",
+    "license": "MIT",
+    "noticeFiles": [
+      "Sources/vanvchen-lab/README.md",
+      "Sources/vanvchen-lab/LICENSE"
+    ]
+  },
+  {
+    "id": "builtin.ricohfuji.vanvchen-lab.van-cinema_yellow",
+    "name": "理光风格·电影黄调",
+    "category": "创意风格",
+    "path": "01-MIT-CCBYSA/Ricoh-Van/van-cinema_yellow.cube",
+    "source": "vanvchen-lab/van-cinematic-gr-photo · MIT",
+    "input": "sRGB → sRGB；仅全局色彩，不含颗粒、光晕、HDF 或局部 HDR 效果",
+    "license": "MIT",
+    "noticeFiles": [
+      "Sources/vanvchen-lab/README.md",
+      "Sources/vanvchen-lab/LICENSE"
+    ]
+  },
+  {
+    "id": "builtin.ricohfuji.vanvchen-lab.van-cinema_green",
+    "name": "理光风格·电影绿调",
+    "category": "创意风格",
+    "path": "01-MIT-CCBYSA/Ricoh-Van/van-cinema_green.cube",
+    "source": "vanvchen-lab/van-cinematic-gr-photo · MIT",
+    "input": "sRGB → sRGB；仅全局色彩，不含颗粒、光晕、HDF 或局部 HDR 效果",
+    "license": "MIT",
+    "noticeFiles": [
+      "Sources/vanvchen-lab/README.md",
+      "Sources/vanvchen-lab/LICENSE"
+    ]
+  },
+  {
+    "id": "builtin.ricohfuji.vanvchen-lab.van-gr_snap",
+    "name": "理光风格·街拍",
+    "category": "创意风格",
+    "path": "01-MIT-CCBYSA/Ricoh-Van/van-gr_snap.cube",
+    "source": "vanvchen-lab/van-cinematic-gr-photo · MIT",
+    "input": "sRGB → sRGB；仅全局色彩，不含颗粒、光晕、HDF 或局部 HDR 效果",
+    "license": "MIT",
+    "noticeFiles": [
+      "Sources/vanvchen-lab/README.md",
+      "Sources/vanvchen-lab/LICENSE"
+    ]
+  },
+  {
+    "id": "builtin.ricohfuji.vanvchen-lab.van-gr_mist",
+    "name": "理光风格·薄雾",
+    "category": "创意风格",
+    "path": "01-MIT-CCBYSA/Ricoh-Van/van-gr_mist.cube",
+    "source": "vanvchen-lab/van-cinematic-gr-photo · MIT",
+    "input": "sRGB → sRGB；仅全局色彩，不含颗粒、光晕、HDF 或局部 HDR 效果",
+    "license": "MIT",
+    "noticeFiles": [
+      "Sources/vanvchen-lab/README.md",
+      "Sources/vanvchen-lab/LICENSE"
+    ]
+  },
+  {
+    "id": "builtin.ricohfuji.vanvchen-lab.van-gr_night",
+    "name": "理光风格·夜景",
+    "category": "创意风格",
+    "path": "01-MIT-CCBYSA/Ricoh-Van/van-gr_night.cube",
+    "source": "vanvchen-lab/van-cinematic-gr-photo · MIT",
+    "input": "sRGB → sRGB；仅全局色彩，不含颗粒、光晕、HDF 或局部 HDR 效果",
+    "license": "MIT",
+    "noticeFiles": [
+      "Sources/vanvchen-lab/README.md",
+      "Sources/vanvchen-lab/LICENSE"
+    ]
+  },
+  {
+    "id": "builtin.ricohfuji.vanvchen-lab.van-fuji_chrome",
+    "name": "富士风格·经典正片",
+    "category": "反转片",
+    "path": "01-MIT-CCBYSA/Fuji-Van/van-fuji_chrome.cube",
+    "source": "vanvchen-lab/van-cinematic-gr-photo · MIT",
+    "input": "sRGB → sRGB；仅全局色彩，不含颗粒、光晕、HDF 或局部 HDR 效果",
+    "license": "MIT",
+    "noticeFiles": [
+      "Sources/vanvchen-lab/README.md",
+      "Sources/vanvchen-lab/LICENSE"
+    ]
+  },
+  {
+    "id": "builtin.ricohfuji.vanvchen-lab.van-fuji_velvia",
+    "name": "富士风格·Velvia鲜艳反转片",
+    "category": "反转片",
+    "path": "01-MIT-CCBYSA/Fuji-Van/van-fuji_velvia.cube",
+    "source": "vanvchen-lab/van-cinematic-gr-photo · MIT",
+    "input": "sRGB → sRGB；仅全局色彩，不含颗粒、光晕、HDF 或局部 HDR 效果",
+    "license": "MIT",
+    "noticeFiles": [
+      "Sources/vanvchen-lab/README.md",
+      "Sources/vanvchen-lab/LICENSE"
+    ]
+  },
+  {
+    "id": "builtin.ricohfuji.vanvchen-lab.van-fuji_eterna",
+    "name": "富士风格·ETERNA电影",
+    "category": "创意风格",
+    "path": "01-MIT-CCBYSA/Fuji-Van/van-fuji_eterna.cube",
+    "source": "vanvchen-lab/van-cinematic-gr-photo · MIT",
+    "input": "sRGB → sRGB；仅全局色彩，不含颗粒、光晕、HDF 或局部 HDR 效果",
+    "license": "MIT",
+    "noticeFiles": [
+      "Sources/vanvchen-lab/README.md",
+      "Sources/vanvchen-lab/LICENSE"
+    ]
+  },
+  {
+    "id": "builtin.ricohfuji.vanvchen-lab.van-fuji_reala",
+    "name": "富士风格·REALA自然色彩",
+    "category": "彩色负片",
+    "path": "01-MIT-CCBYSA/Fuji-Van/van-fuji_reala.cube",
+    "source": "vanvchen-lab/van-cinematic-gr-photo · MIT",
+    "input": "sRGB → sRGB；仅全局色彩，不含颗粒、光晕、HDF 或局部 HDR 效果",
+    "license": "MIT",
+    "noticeFiles": [
+      "Sources/vanvchen-lab/README.md",
+      "Sources/vanvchen-lab/LICENSE"
+    ]
+  },
+  {
+    "id": "builtin.ricohfuji.abpy.astia_srgb",
+    "name": "富士·ASTIA柔和",
+    "category": "反转片",
+    "path": "03-NONCOMMERCIAL/Fuji-abpy/astia_sRGB.cube",
+    "source": "Aaron (abpy) · FujifilmCameraProfiles · CC BY-NC-SA 4.0",
+    "input": "sRGB；JPEG / HEIF 新编辑自动启用近似影调适配，减少重复对比；无法精确还原相机原始影调。RAW 保留原 LUT 输入要求。",
+    "license": "CC BY-NC-SA 4.0",
+    "noticeFiles": [
+      "Sources/abpy/README.md"
+    ]
+  },
+  {
+    "id": "builtin.ricohfuji.abpy.bleach-bypass_srgb",
+    "name": "富士·ETERNA漂白旁路",
+    "category": "创意风格",
+    "path": "03-NONCOMMERCIAL/Fuji-abpy/bleach bypass_sRGB.cube",
+    "source": "Aaron (abpy) · FujifilmCameraProfiles · CC BY-NC-SA 4.0",
+    "input": "sRGB；JPEG / HEIF 新编辑自动启用近似影调适配，减少重复对比；无法精确还原相机原始影调。RAW 保留原 LUT 输入要求。",
+    "license": "CC BY-NC-SA 4.0",
+    "noticeFiles": [
+      "Sources/abpy/README.md"
+    ]
+  },
+  {
+    "id": "builtin.ricohfuji.abpy.classic-chrome_srgb",
+    "name": "富士·经典正片",
+    "category": "反转片",
+    "path": "03-NONCOMMERCIAL/Fuji-abpy/classic chrome_sRGB.cube",
+    "source": "Aaron (abpy) · FujifilmCameraProfiles · CC BY-NC-SA 4.0",
+    "input": "sRGB；JPEG / HEIF 新编辑自动启用近似影调适配，减少重复对比；无法精确还原相机原始影调。RAW 保留原 LUT 输入要求。",
+    "license": "CC BY-NC-SA 4.0",
+    "noticeFiles": [
+      "Sources/abpy/README.md"
+    ]
+  },
+  {
+    "id": "builtin.ricohfuji.abpy.classic-neg_srgb",
+    "name": "富士·经典负片",
+    "category": "彩色负片",
+    "path": "03-NONCOMMERCIAL/Fuji-abpy/classic neg_sRGB.cube",
+    "source": "Aaron (abpy) · FujifilmCameraProfiles · CC BY-NC-SA 4.0",
+    "input": "sRGB；JPEG / HEIF 新编辑自动启用近似影调适配，减少重复对比；无法精确还原相机原始影调。RAW 保留原 LUT 输入要求。",
+    "license": "CC BY-NC-SA 4.0",
+    "noticeFiles": [
+      "Sources/abpy/README.md"
+    ]
+  },
+  {
+    "id": "builtin.ricohfuji.abpy.eterna_srgb",
+    "name": "富士·ETERNA电影",
+    "category": "创意风格",
+    "path": "03-NONCOMMERCIAL/Fuji-abpy/eterna_sRGB.cube",
+    "source": "Aaron (abpy) · FujifilmCameraProfiles · CC BY-NC-SA 4.0",
+    "input": "sRGB；JPEG / HEIF 新编辑自动启用近似影调适配，减少重复对比；无法精确还原相机原始影调。RAW 保留原 LUT 输入要求。",
+    "license": "CC BY-NC-SA 4.0",
+    "noticeFiles": [
+      "Sources/abpy/README.md"
+    ]
+  },
+  {
+    "id": "builtin.ricohfuji.abpy.nostalgic-neg_srgb",
+    "name": "富士·怀旧负片",
+    "category": "彩色负片",
+    "path": "03-NONCOMMERCIAL/Fuji-abpy/nostalgic neg_sRGB.cube",
+    "source": "Aaron (abpy) · FujifilmCameraProfiles · CC BY-NC-SA 4.0",
+    "input": "sRGB；JPEG / HEIF 新编辑自动启用近似影调适配，减少重复对比；无法精确还原相机原始影调。RAW 保留原 LUT 输入要求。",
+    "license": "CC BY-NC-SA 4.0",
+    "noticeFiles": [
+      "Sources/abpy/README.md"
+    ]
+  },
+  {
+    "id": "builtin.ricohfuji.abpy.pro-neg-hi_srgb",
+    "name": "富士·专业负片高对比",
+    "category": "彩色负片",
+    "path": "03-NONCOMMERCIAL/Fuji-abpy/pro neg hi_sRGB.cube",
+    "source": "Aaron (abpy) · FujifilmCameraProfiles · CC BY-NC-SA 4.0",
+    "input": "sRGB；JPEG / HEIF 新编辑自动启用近似影调适配，减少重复对比；无法精确还原相机原始影调。RAW 保留原 LUT 输入要求。",
+    "license": "CC BY-NC-SA 4.0",
+    "noticeFiles": [
+      "Sources/abpy/README.md"
+    ]
+  },
+  {
+    "id": "builtin.ricohfuji.abpy.pro-neg-std_srgb",
+    "name": "富士·专业负片标准",
+    "category": "彩色负片",
+    "path": "03-NONCOMMERCIAL/Fuji-abpy/pro neg std_sRGB.cube",
+    "source": "Aaron (abpy) · FujifilmCameraProfiles · CC BY-NC-SA 4.0",
+    "input": "sRGB；JPEG / HEIF 新编辑自动启用近似影调适配，减少重复对比；无法精确还原相机原始影调。RAW 保留原 LUT 输入要求。",
+    "license": "CC BY-NC-SA 4.0",
+    "noticeFiles": [
+      "Sources/abpy/README.md"
+    ]
+  },
+  {
+    "id": "builtin.ricohfuji.abpy.provia_srgb",
+    "name": "富士·PROVIA标准",
+    "category": "反转片",
+    "path": "03-NONCOMMERCIAL/Fuji-abpy/provia_sRGB.cube",
+    "source": "Aaron (abpy) · FujifilmCameraProfiles · CC BY-NC-SA 4.0",
+    "input": "sRGB；JPEG / HEIF 新编辑自动启用近似影调适配，减少重复对比；无法精确还原相机原始影调。RAW 保留原 LUT 输入要求。",
+    "license": "CC BY-NC-SA 4.0",
+    "noticeFiles": [
+      "Sources/abpy/README.md"
+    ]
+  },
+  {
+    "id": "builtin.ricohfuji.abpy.reala-ace_srgb",
+    "name": "富士·REALA ACE",
+    "category": "彩色负片",
+    "path": "03-NONCOMMERCIAL/Fuji-abpy/reala ace_sRGB.cube",
+    "source": "Aaron (abpy) · FujifilmCameraProfiles · CC BY-NC-SA 4.0",
+    "input": "sRGB；JPEG / HEIF 新编辑自动启用近似影调适配，减少重复对比；无法精确还原相机原始影调。RAW 保留原 LUT 输入要求。",
+    "license": "CC BY-NC-SA 4.0",
+    "noticeFiles": [
+      "Sources/abpy/README.md"
+    ]
+  },
+  {
+    "id": "builtin.ricohfuji.abpy.velvia_srgb",
+    "name": "富士·Velvia鲜艳",
+    "category": "反转片",
+    "path": "03-NONCOMMERCIAL/Fuji-abpy/velvia_sRGB.cube",
+    "source": "Aaron (abpy) · FujifilmCameraProfiles · CC BY-NC-SA 4.0",
+    "input": "sRGB；JPEG / HEIF 新编辑自动启用近似影调适配，减少重复对比；无法精确还原相机原始影调。RAW 保留原 LUT 输入要求。",
+    "license": "CC BY-NC-SA 4.0",
+    "noticeFiles": [
+      "Sources/abpy/README.md"
+    ]
+  },
+  {
+    "id": "builtin.ricohfuji.sjclijie.eterna-500t-3523xd-v1",
+    "name": "富士胶片·ETERNA 500T",
+    "category": "彩色负片",
+    "path": "01-MIT-CCBYSA/Fuji-Film/eterna-500t-3523xd-v1.cube",
+    "source": "Jan Lohse · Spectral Film LUT · GRKit / sjclijie 适配 · MIT",
+    "input": "sRGB → sRGB",
+    "license": "MIT",
+    "noticeFiles": [
+      "Sources/sjclijie/README.md",
+      "Sources/sjclijie/NOTICE.md",
+      "Sources/sjclijie/LICENSE.md",
+      "Sources/sjclijie/licenses/GRKit-MIT-LICENSE.txt",
+      "Sources/sjclijie/licenses/GRKit-NOTICE.md",
+      "Sources/sjclijie/licenses/SPECTRAL_FILM_LUT_LICENSE.txt",
+      "Sources/sjclijie/licenses/SPEKTRAFILM_LICENSE.txt"
+    ]
+  },
+  {
+    "id": "builtin.ricohfuji.sjclijie.pro-400h-crystal-v1",
+    "name": "富士胶片·Pro 400H",
+    "category": "彩色负片",
+    "path": "01-MIT-CCBYSA/Fuji-Film/pro-400h-crystal-v1.cube",
+    "source": "Andrea Volpato · spektrafilm · GRKit / sjclijie 适配 · CC BY-SA 4.0",
+    "input": "sRGB → sRGB",
+    "license": "CC BY-SA 4.0",
+    "noticeFiles": [
+      "Sources/sjclijie/README.md",
+      "Sources/sjclijie/NOTICE.md",
+      "Sources/sjclijie/LICENSE.md",
+      "Sources/sjclijie/licenses/GRKit-MIT-LICENSE.txt",
+      "Sources/sjclijie/licenses/GRKit-NOTICE.md",
+      "Sources/sjclijie/licenses/SPECTRAL_FILM_LUT_LICENSE.txt",
+      "Sources/sjclijie/licenses/SPEKTRAFILM_LICENSE.txt"
+    ]
+  },
+  {
+    "id": "builtin.ricohfuji.sjclijie.xtra-400-crystal-v1",
+    "name": "富士胶片·Superia X-TRA 400",
+    "category": "彩色负片",
+    "path": "01-MIT-CCBYSA/Fuji-Film/xtra-400-crystal-v1.cube",
+    "source": "Andrea Volpato · spektrafilm · GRKit / sjclijie 适配 · CC BY-SA 4.0",
+    "input": "sRGB → sRGB",
+    "license": "CC BY-SA 4.0",
+    "noticeFiles": [
+      "Sources/sjclijie/README.md",
+      "Sources/sjclijie/NOTICE.md",
+      "Sources/sjclijie/LICENSE.md",
+      "Sources/sjclijie/licenses/GRKit-MIT-LICENSE.txt",
+      "Sources/sjclijie/licenses/GRKit-NOTICE.md",
+      "Sources/sjclijie/licenses/SPECTRAL_FILM_LUT_LICENSE.txt",
+      "Sources/sjclijie/licenses/SPEKTRAFILM_LICENSE.txt"
+    ]
+  },
+  {
+    "id": "builtin.ricohfuji.sjclijie.velvia-100-v1",
+    "name": "富士胶片·Velvia 100",
+    "category": "反转片",
+    "path": "01-MIT-CCBYSA/Fuji-Film/velvia-100-v1.cube",
+    "source": "Andrea Volpato · spektrafilm · GRKit / sjclijie 适配 · CC BY-SA 4.0",
+    "input": "sRGB → sRGB",
+    "license": "CC BY-SA 4.0",
+    "noticeFiles": [
+      "Sources/sjclijie/README.md",
+      "Sources/sjclijie/NOTICE.md",
+      "Sources/sjclijie/LICENSE.md",
+      "Sources/sjclijie/licenses/GRKit-MIT-LICENSE.txt",
+      "Sources/sjclijie/licenses/GRKit-NOTICE.md",
+      "Sources/sjclijie/licenses/SPECTRAL_FILM_LUT_LICENSE.txt",
+      "Sources/sjclijie/licenses/SPEKTRAFILM_LICENSE.txt"
+    ]
+  },
+  {
+    "id": "builtin.ricohfuji.yunmin311.grhdf_posfilm_srgb",
+    "name": "理光HDF风格·正片",
+    "category": "反转片",
+    "path": "02-AUTHOR-PERMISSION/Ricoh-HDF/GRHDF_POSFILM_sRGB.cube",
+    "source": "yunmin311 · nikon-np3-recipes · 作者 README 署名授权",
+    "input": "sRGB → sRGB；来自 Nikon NP3 参数的理光风格近似，不含 HDF 扩散",
+    "license": "作者README授权：可下载、使用、修改和再分发，需署名；未提供标准许可文本",
+    "noticeFiles": [
+      "Sources/yunmin311/README.md",
+      "Sources/yunmin311/gr-hdf-positive-film/README.md",
+      "Sources/yunmin311/THIRD_PARTY_LICENSES.txt"
+    ]
+  },
+  {
+    "id": "builtin.ricohfuji.yunmin311.grhdf_negfilm_srgb",
+    "name": "理光HDF风格·负片",
+    "category": "彩色负片",
+    "path": "02-AUTHOR-PERMISSION/Ricoh-HDF/GRHDF_NEGFILM_sRGB.cube",
+    "source": "yunmin311 · nikon-np3-recipes · 作者 README 署名授权",
+    "input": "sRGB → sRGB；来自 Nikon NP3 参数的理光风格近似，不含 HDF 扩散",
+    "license": "作者README授权：可下载、使用、修改和再分发，需署名；未提供标准许可文本",
+    "noticeFiles": [
+      "Sources/yunmin311/README.md",
+      "Sources/yunmin311/gr-hdf-negative-film/README.md",
+      "Sources/yunmin311/THIRD_PARTY_LICENSES.txt"
+    ]
+  },
+  {
+    "id": "builtin.ricohfuji.yunmin311.grhdf_bleach_srgb",
+    "name": "理光HDF风格·漂白旁路",
+    "category": "创意风格",
+    "path": "02-AUTHOR-PERMISSION/Ricoh-HDF/GRHDF_BLEACH_sRGB.cube",
+    "source": "yunmin311 · nikon-np3-recipes · 作者 README 署名授权",
+    "input": "sRGB → sRGB；来自 Nikon NP3 参数的理光风格近似，不含 HDF 扩散",
+    "license": "作者README授权：可下载、使用、修改和再分发，需署名；未提供标准许可文本",
+    "noticeFiles": [
+      "Sources/yunmin311/README.md",
+      "Sources/yunmin311/gr-hdf-bleach/README.md",
+      "Sources/yunmin311/THIRD_PARTY_LICENSES.txt"
+    ]
+  }
+]
