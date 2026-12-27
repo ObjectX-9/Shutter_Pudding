@@ -8,6 +8,14 @@
 
 快门布丁是一款用 SwiftUI 开发的摄影工具，当前以 **Canon EOS R6 Mark II（固件 1.7.0）** 为适配基准。手机和相机在同一局域网内就能使用 CCAPI 遥控和机内配方，无需部署社区服务。
 
+## 界面预览
+
+| 实时取景与构图 | 机内配方 | LUT 库 | 手机暗房 |
+| :---: | :---: | :---: | :---: |
+| [![拍摄页在实时画面上叠加人物姿势和构图引导线](docs/screenshots/camera.png)](docs/screenshots/camera.png) | [![配方页对比日系清透和复古胶片的预览、色温与曝光补偿](docs/screenshots/recipes.png)](docs/screenshots/recipes.png) | [![LUT 库用同一张示例照片展示不同滤镜的色彩效果](docs/screenshots/lut-library.png)](docs/screenshots/lut-library.png) | [![手机暗房预览调色效果，支持切换 LUT 和对比原图](docs/screenshots/darkroom.png)](docs/screenshots/darkroom.png) |
+
+以上为 iPhone 17 Pro Max 实机截图，点击图片可查看大图。
+
 ## 第一次使用
 
 以下以 CCAPI 连接为例。已有 App 的用户可以直接从这里开始。开发者可先看[从源码运行](#从源码运行)。
